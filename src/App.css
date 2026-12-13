@@ -1,6 +1,6 @@
 :root {
-  --bg: #f8fafc;
-  --surface: #ffffff;
+  --bg: #F4F0EB;
+  --surface: #EEEEEE;
   --text: #0f172a;
   --muted: #64748b;
   --primary: #2563eb;
@@ -80,6 +80,7 @@ body {
 .hero-card h1 {
   margin-bottom: 1rem;
   font-size: 2rem;
+  color: #0f172a;
 }
 
 .hero-card p {
@@ -186,6 +187,7 @@ body {
   border-radius: var(--radius);
   font-family: inherit;
   font-size: 0.95rem;
+  background-color: #EEEEEE;
 }
 
 .form-actions {
@@ -217,7 +219,7 @@ body {
 }
 
 .btn-secondary {
-  background: #f1f5f9;
+  background: #D5E8E6;
   color: var(--text);
   border-color: var(--border);
 }
@@ -260,6 +262,7 @@ body {
 .user-banner {
   margin-bottom: 1.5rem;
   border-left: 4px solid var(--primary);
+  color: #0f172a;
 }
 
 .text-muted {
@@ -271,6 +274,7 @@ body {
   text-align: center;
   padding: 2rem;
   color: var(--muted);
+  background-color: #64748b;
 }
 
 .mb-1 {
