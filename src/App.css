@@ -3,11 +3,11 @@
   --surface: #EEEEEE;
   --text: #0f172a;
   --muted: #64748b;
-  --primary: #2563eb;
+  --primary: #56ae99;
   --primary-hover: #1d4ed8;
   --danger: #dc2626;
-  --border: #e2e8f0;
-  --radius: 8px;
+  --border: black;
+  --radius: 15px;
 }
 
 * {
@@ -183,11 +183,12 @@ body {
 .form-group input,
 .form-group textarea {
   padding: 0.6rem;
-  border: 1px solid var(--border);
+  border: 1.5px solid;
   border-radius: var(--radius);
   font-family: inherit;
   font-size: 0.95rem;
   background-color: #EEEEEE;
+  border-color: #80426E;
 }
 
 .form-actions {
@@ -274,7 +275,6 @@ body {
   text-align: center;
   padding: 2rem;
   color: var(--muted);
-  background-color: #64748b;
 }
 
 .mb-1 {
